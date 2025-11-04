@@ -1,0 +1,100 @@
+{
+  "quizz": [
+    {
+      "id": 1,
+      "title": "Quiz de culture générale",
+      "description": "Un quiz pour tester vos connaissances générales"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "quizzId": 1,
+      "title": "Quelle est la capitale de la France ?"
+    },
+    {
+      "id": 2,
+      "quizzId": 1,
+      "title": "Combien de continents compte la Terre ?"
+    },
+    {
+      "id": 3,
+      "quizzId": 1,
+      "title": "Quel est le langage de programmation créé par Brendan Eich ?"
+    }
+  ],
+  "answers": [
+    {
+      "id": 1,
+      "questionId": 1,
+      "text": "Paris",
+      "isCorrect": true
+    },
+    {
+      "id": 2,
+      "questionId": 1,
+      "text": "Londres",
+      "isCorrect": false
+    },
+    {
+      "id": 3,
+      "questionId": 1,
+      "text": "Berlin",
+      "isCorrect": false
+    },
+    {
+      "id": 4,
+      "questionId": 1,
+      "text": "Madrid",
+      "isCorrect": false
+    },
+    {
+      "id": 5,
+      "questionId": 2,
+      "text": "5",
+      "isCorrect": false
+    },
+    {
+      "id": 6,
+      "questionId": 2,
+      "text": "6",
+      "isCorrect": false
+    },
+    {
+      "id": 7,
+      "questionId": 2,
+      "text": "7",
+      "isCorrect": true
+    },
+    {
+      "id": 8,
+      "questionId": 2,
+      "text": "8",
+      "isCorrect": false
+    },
+    {
+      "id": 9,
+      "questionId": 3,
+      "text": "Python",
+      "isCorrect": false
+    },
+    {
+      "id": 10,
+      "questionId": 3,
+      "text": "JavaScript",
+      "isCorrect": true
+    },
+    {
+      "id": 11,
+      "questionId": 3,
+      "text": "Java",
+      "isCorrect": false
+    },
+    {
+      "id": 12,
+      "questionId": 3,
+      "text": "C++",
+      "isCorrect": false
+    }
+  ]
+}
