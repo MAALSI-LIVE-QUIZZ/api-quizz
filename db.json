@@ -10,17 +10,20 @@
     {
       "id": 1,
       "quizzId": 1,
-      "title": "Quelle est la capitale de la France ?"
+      "title": "Quelle est la capitale de la France ?",
+      "explanation": "Paris est la capitale de la France depuis le 6ème siècle. C'est le centre politique, économique et culturel du pays."
     },
     {
       "id": 2,
       "quizzId": 1,
-      "title": "Combien de continents compte la Terre ?"
+      "title": "Combien de continents compte la Terre ?",
+      "explanation": "La Terre compte 7 continents : Afrique, Amérique du Nord, Amérique du Sud, Antarctique, Asie, Europe et Océanie."
     },
     {
       "id": 3,
       "quizzId": 1,
-      "title": "Quel est le langage de programmation créé par Brendan Eich ?"
+      "title": "Quel est le langage de programmation créé par Brendan Eich ?",
+      "explanation": "JavaScript a été créé par Brendan Eich en 1995 en seulement 10 jours pour le navigateur Netscape Navigator. Il est devenu l'un des langages les plus populaires au monde."
     }
   ],
   "answers": [
